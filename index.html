@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Kamu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <audio id="music" loop>
+    <source src="lagu.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- HALAMAN 1: BUNGA CANTIK -->
+  <div class="page active flower-page">
+    <div class="content flower-content">
+
+      <div class="garden animate" id="garden">
+        <div class="flower flower1">
+          <div class="stem"></div>
+          <div class="leaf leaf-left"></div>
+          <div class="leaf leaf-right"></div>
+
+          <div class="flower-bloom">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="petal p6"></span>
+            <span class="center-flower"></span>
+          </div>
+        </div>
+
+        <div class="flower flower2">
+          <div class="stem"></div>
+          <div class="leaf leaf-left"></div>
+          <div class="leaf leaf-right"></div>
+
+          <div class="flower-bloom">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="petal p6"></span>
+            <span class="center-flower"></span>
+          </div>
+        </div>
+
+        <div class="flower flower3">
+          <div class="stem"></div>
+          <div class="leaf leaf-left"></div>
+          <div class="leaf leaf-right"></div>
+
+          <div class="flower-bloom">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="petal p6"></span>
+            <span class="center-flower"></span>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="flower-title typing-title" data-text="Sebelum kamu baca..."></h2>
+
+      <p class="flower-text typing-text" data-text="Ada sesuatu kecil yang aku buat dari hati."></p>
+
+      <button class="btn flower-btn" id="flowerBtn" onclick="nextPage()">Mulai Baca 💌</button>
+    </div>
+  </div>
+
+  <!-- HALAMAN 2 -->
+  <div class="page">
+    <div class="content">
+      <div class="badge">Untuk seseorang yang masih aku sayang</div>
+
+      <h1>Hai, Sayang</h1>
+
+      <p class="subtitle">
+        Aku bikin halaman kecil ini bukan buat memaksa kamu kembali,
+        tapi buat menyampaikan hal yang selama ini masih aku simpan baik-baik.
+      </p>
+
+      <button class="btn" onclick="nextPage()">Baca pelan-pelan ya 💌</button>
+    </div>
+  </div>
+
+  <!-- HALAMAN 3 -->
+  <div class="page">
+    <div class="content card-box">
+      <h2>Aku Mau Jujur...</h2>
+
+      <p>
+        Aku tahu, mungkin semuanya tidak selalu berjalan seperti yang kita harapkan.
+        Ada hal yang pernah bikin kamu kecewa, ada sikapku yang mungkin belum cukup dewasa,
+        dan ada momen yang seharusnya bisa aku jaga lebih baik.
+      </p>
+
+      <div class="nav-btn">
+        <button class="btn secondary" onclick="prevPage()">Kembali</button>
+        <button class="btn" onclick="nextPage()">Lanjut</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HALAMAN 4 -->
+  <div class="page">
+    <div class="content card-box">
+      <h2>Tapi Aku Sadar...</h2>
+
+      <p>
+        Setelah semua yang terjadi, aku sadar satu hal:
+        kamu bukan sekadar seseorang yang pernah hadir di hidupku.
+        Kamu adalah orang yang pernah membuat hari-hariku terasa lebih tenang,
+        lebih hangat, dan lebih berarti.
+      </p>
+
+      <div class="nav-btn">
+        <button class="btn secondary" onclick="prevPage()">Kembali</button>
+        <button class="btn" onclick="nextPage()">Lanjut</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HALAMAN 5 -->
+  <div class="page">
+    <div class="content card-box">
+      <h2>Aku Tidak Mau Banyak Janji</h2>
+
+      <p>
+        Aku cuma ingin kesempatan untuk memperbaiki,
+        membuktikan dengan sikap, dan memulai lagi dengan cara yang lebih baik.
+        Kalau kamu masih punya sedikit ruang untuk aku,
+        aku ingin kita coba pelan-pelan lagi.
+      </p>
+
+      <div class="nav-btn">
+        <button class="btn secondary" onclick="prevPage()">Kembali</button>
+        <button class="btn" onclick="nextPage()">Lanjut</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HALAMAN 6 -->
+  <div class="page">
+    <div class="content card-box">
+      <h2>Jadi gimana kamu mau balikan lagi?</h2>
+
+      <p>
+        Kalau hati kamu masih bisa mempertimbangkan,
+        maukah kamu kasih aku satu kesempatan untuk memperbaiki semuanya?
+      </p>
+
+      <div class="choice">
+        <button class="btn" onclick="openYesPage()">Iya aku mau 🤍</button>
+        <button class="btn secondary no-btn" id="noBtn">Maaf aku ga bisa</button>
+      </div>
+
+      <div class="nav-btn">
+        <button class="btn secondary" onclick="prevPage()">Kembali</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HALAMAN 7: SLIDE FOTO -->
+  <div class="page" id="yesPage">
+    <div class="content card-box special-page">
+      <h2>Aku Senang Banget 🤍</h2>
+
+      <p class="special-text">
+        Makasih ya karena masih mau buka sedikit ruang buat aku.
+        Aku nggak janji dengan kata-kata yang berlebihan,
+        tapi aku mau buktiin pelan-pelan kalau kali ini aku benar-benar serius
+        untuk jaga kamu, ngerti kamu, dan bahagiain kamu lagi.
+      </p>
+
+      <div class="photo-slider">
+        <div class="photo-track">
+          <img src="images/foto1.jpg" alt="Foto 1" />
+          <img src="images/foto2.jpg" alt="Foto 2" />
+          <img src="images/foto3.jpg" alt="Foto 3" />
+          <img src="images/foto4.jpg" alt="Foto 4" />
+
+          <img src="images/foto1.jpg" alt="Foto 1" />
+          <img src="images/foto2.jpg" alt="Foto 2" />
+          <img src="images/foto3.jpg" alt="Foto 3" />
+          <img src="images/foto4.jpg" alt="Foto 4" />
+        </div>
+      </div>
+
+      <p class="special-note">
+        Kalau kamu mau, ayo kita mulai lagi pelan-pelan...
+        dari obrolan kecil, dari perhatian kecil,
+        dan dari hati yang sama-sama kita jaga 🤍
+      </p>
+
+      <div class="nav-btn">
+        <button class="btn secondary" onclick="prevPage()">Kembali</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="dots" id="dots"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
